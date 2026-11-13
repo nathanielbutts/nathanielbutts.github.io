@@ -1,5 +1,32 @@
 # WCKY ARES - Net Notes
 
+## Net 23:  2026.11.12(JD316)@1930
+
+### Basic Info
+  * Freq = 147.615
+  * Start time = 1930
+  * End time = 1947
+  * Total check-ins = 11
+
+### Check-ins
+  1 KD9GRD MIKE WC IO
+  2 KI4HEJ FRANK WC IO
+  3 KO4PVI JOSEPH WC IO
+  4 KN4WLM MICKEY WC IO
+  5 KR4MKD
+  6 WJ4T RANDY WC
+  7 K9CHS GARY WC
+  8 KY4JPS PAT WC
+  9 K4WKU STEVE WC
+  10 KQ4TIV NATHAN WC EC
+  11 KR4JKU MIKE WC
+  
+
+### Announcements
+  * Club meeting for everyone 11/14 at Downtown Public Library
+    * Demonstration of packet radio
+    * Any requests for demonstrations or topics to cover?
+
 ## Net 22:  2026.11.05(JD309)@1930
 
 ### Basic Info
