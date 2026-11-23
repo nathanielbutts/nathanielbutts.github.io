@@ -1,0 +1,33 @@
+Is this frequency in use?  Is this frequency in use?
+
+<<break>>
+
+Good evening and welcome to net number <net number> of the Warren County ARES tactical net.  My call sign is <<call sign>> and I will be your net control station tonight.  This will be a directed net so I ask that all traffic be brief and directed to net control.
+
+If there is any emergency or priority traffice, please call now.
+
+<<break>>
+
+If an emergency does arise, please use the pro-word "emergency" and we will stop to assist you.
+
+Under normal operation we will hold this every Thursday at 7:30 PM on this, the 147.165 repeater.  If this repeater is unavailable our first backup will be the 147.330 MHz with a PL tone of 107.2.
+
+ARES is a great way to volunteer your time and services to your local communities. Emergencies, no matter how large are always local in nature. Please consider joining ARES as we are actively recruiting new members. If you are listenting and do not have a license or know someone who would like to become a ham radio operator, please go to ky4bg.com and scroll down to the Testing section.  There you will find upcoming tests as well as instructions for how to get your license.  The KCARC youtube channel also has videos with lessons on the Technician and General class license tests.
+
+<<break>>
+
+<<Look at echolink>>
+
+We will now take check-ins to the Warren County ARES tactical net.  Please give your callsign slowly and phonetically, followed by name, location, and with or without traffic. 
+
+Please call <<call sign>> now.
+
+<<Take check ins>>
+
+<<Make announcements first, then take traffic>>
+
+Anyone else wanting to check in to the Warren County ARES tactical net, please call now.
+
+<<break>>
+
+Hearing none we will now close the warren County ARES tactical net.  We had a total of <check total> check ins.  Thank you for supporting ARES and we will now return this frequency back to normal amateur use.
