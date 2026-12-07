@@ -1,0 +1,33 @@
+Department,Station,Designation,Address,City,State,ZIP,Latitude,Longitude,Maidenhead,Elevation_ft_AMSL,Notes
+Warren County Fire Department,Alvaton 1,County,6403 Old Scottsville Rd,Alvaton,KY,42122,36.876,-86.354,EM66tv,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Alvaton 2,County,8352 Cemetery Rd,Bowling Green,KY,42103,36.939,-86.314,EM66uw,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Alvaton 3,County,122 JFS Cir,Bowling Green,KY,42104,36.924,-86.412,EM66tw,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Alvaton 4,County,3383 Cumberland Trace Rd,Bowling Green,KY,42103,36.976,-86.389,EM66tx,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Barren River 1,County,121 Jenkins Rd,Bowling Green,KY,42101,37.056,-86.52,EM67rb,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Barren River 2,County,529 Brookwood Dr,Bowling Green,KY,42101,36.989,-86.504,EM66rx,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Browning 1,County,3866 Browning Rd,Rockfield,KY,42274,36.946,-86.606,EM66qw,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Browning 2,County,325 Kitchens South Rd,Bowling Green,KY,42101,36.964,-86.521,EM66rx,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Gott,County,5636 Porter Pke,Bowling Green,KY,42103,36.973,-86.314,EM66ux,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Gott 2,County,1424 Sunnyside Gotts Rd,Bowling Green,KY,42101,37.019,-86.312,EM67ua,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Hadley,County,255 Hadley School Rd,Bowling Green,KY,42101,37.059,-86.606,EM67qb,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Plano 1,County,3210 Plano Rd,Bowling Green,KY,42104,36.88,-86.418,EM66sv,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Plano 2,County,7124 Woodburn Allen Springs Rd,Bowling Green,KY,42104,36.845,-86.429,EM66su,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Richardsville 1,County,1185 Richardsville Rd,Bowling Green,KY,42101,37.096,-86.464,EM67sc,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Richardsville 2,County,1107 Mt Olivet Girkin Rd,Bowling Green,KY,42101,37.062,-86.371,EM67tb,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Richardsville 3,County,288 Oak St,Bowling Green,KY,42101,37.02,-86.379,EM67ta,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Richardsville 4,County,9408 KY Hwy 185,Bowling Green,KY,42101,37.116,-86.423,EM67sc,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Richardsville 5,County,198 Slim Island Rd,Bowling Green,KY,42101,37.036,-86.445,EM67sa,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Richardsville 6,County,3773 Riverside Benleo Rd,Bowling Green,KY,42101,37.157,-86.545,EM67rd,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Smiths Grove 1,County,124 Main St S,Smiths Grove,KY,42171,37.052,-86.208,EM67vb,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Smiths Grove 2,County,6906 Gotts Hydro Rd,Smiths Grove,KY,42171,36.974,-86.193,EM66vx,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Smiths Grove 3,County,11047 Glasgow Rd,Smiths Grove,KY,42171,37.03,-86.144,EM67wa,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Woodburn 1,County,900 Woodburn Allen Springs Rd,Woodburn,KY,42170,36.842,-86.526,EM66ru,,GIS coordinates rounded; elevation unverified
+Warren County Fire Department,Woodburn 2,County,7055 Nashville Rd,Bowling Green,KY,42101,36.913,-86.512,EM66rv,,GIS coordinates rounded; elevation unverified
+Bowling Green Fire Department,BGFD 1 - Central,City,701 E 7th Av,Bowling Green,KY,42101,36.993,-86.435,EM66sx,,GIS coordinates rounded; elevation unverified
+Bowling Green Fire Department,BGFD 2 - Airport,City,1102 Woodhurst St,Bowling Green,KY,42103,36.964,-86.429,EM66sx,,GIS coordinates rounded; elevation unverified
+Bowling Green Fire Department,BGFD 3 - Southside,City,150 Bennett Ln,Bowling Green,KY,42104,36.939,-86.483,EM66sw,,GIS coordinates rounded; elevation unverified
+Bowling Green Fire Department,BGFD 4 - Westside,City,835 Morgantown Rd,Bowling Green,KY,42101,36.988,-86.474,EM66sx,,GIS coordinates rounded; elevation unverified
+Bowling Green Fire Department,BGFD 5 - Northside,City,250 Porter Pke,Bowling Green,KY,42103,37.007,-86.388,EM67ta,,GIS coordinates rounded; elevation unverified
+Bowling Green Fire Department,BGFD 6 - Greenwood,City,201 Cherry Farm Ln,Bowling Green,KY,42103,36.93,-86.412,EM66tw,,GIS coordinates rounded; elevation unverified
+Bowling Green Fire Department,BGFD 7 - Lovers Ln,City,385 Lovers Ln,Bowling Green,KY,42103,36.971,-86.404,EM66tx,,GIS coordinates rounded; elevation unverified
+Bowling Green Fire Department,BGFD 8 - Transpark,City,756 Glasgow Rd,Bowling Green,KY,42101,37.034,-86.324,EM67ua,,GIS coordinates rounded; elevation unverified
