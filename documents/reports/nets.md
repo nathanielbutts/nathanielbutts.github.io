@@ -1,5 +1,28 @@
 # WCKY ARES - Net Notes
 
+## Net 24: 2026.11.19(JD325)@1930
+
+### Basic Info
+  * Freq = 147.615
+  * Start time = 1930
+  * End time = 1941
+  * Total check-ins = 11
+
+### Check-ins
+  KY4JPS
+  K9CHS
+  KO4PVI
+  KN4WLM
+  KR4JKU
+  KS5KY
+  KR4CWS
+  KD9GRD
+  K4WKU
+  KR4PVF
+  KR4MKD
+
+
+
 ## Net 23:  2026.11.12(JD316)@1930
 
 ### Basic Info
