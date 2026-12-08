@@ -1,1 +1,4 @@
-1. There will not be a net on 11/27 due to Thanksgiving
+1. Digital methods will be a valuable skill in our arsenal.  I want to make sure our county is ready to use these methods and then help push these to the rest of District and State.  
+  1. There is already a Kentucky Winlink Net every week hosted by AF4Y, you can use HF or VHF RMS to send these.
+  2. I will be starting a VHF only Winlink Net after the first of the year
+  3. More details will be given soon.  If you are interested, start reading about AX.25 packet radio, Winlink, and watching lots of videos.
