@@ -2,7 +2,7 @@ Is this frequency in use?  Is this frequency in use?
 
 <<break>>
 
-Good evening and welcome to Net 24 for Warren County Kentucky ARES for District 3. My call sign is < > and my name is < >. I will be your net control station. Tonight will be an informal but  directed net so I ask that when you check in, please give your callsign slowly and phonetically, name, and area, and if you have traffic for the net or not.  
+Good evening and welcome to {{net_number}} for Warren County Kentucky ARES for District 3. My call sign is < > and my name is < >. I will be your net control station. Tonight will be an informal but  directed net so I ask that when you check in, please give your callsign slowly and phonetically, name, and area, and if you have traffic for the net or not.  
 
 <<break>>
 

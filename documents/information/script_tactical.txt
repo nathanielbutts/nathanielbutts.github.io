@@ -2,7 +2,7 @@ Is this frequency in use?  Is this frequency in use?
 
 <<break>>
 
-Good evening and welcome to net number <net number> of the Warren County ARES tactical net.  My call sign is <<call sign>> and I will be your net control station tonight.  This will be a directed net so I ask that all traffic be brief and directed to net control.
+Good evening and welcome to net number {{net_number}} of the Warren County ARES tactical net.  My call sign is <<call sign>> and I will be your net control station tonight.  This will be a directed net so I ask that all traffic be brief and directed to net control.
 
 If there is any emergency or priority traffice, please call now.
 
