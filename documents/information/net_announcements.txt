@@ -1,4 +1,5 @@
-1. Digital methods will be a valuable skill in our arsenal.  I want to make sure our county is ready to use these methods and then help push these to the rest of District and State.  
+1. Gary K9CHS will be NCS for December 24 Net, if he is able.  If he needs someone to cover, he may reach out if his plans change.
+2. Digital methods will be a valuable skill in our arsenal.  I want to make sure our county is ready to use these methods and then help push these to the rest of District and State.  
   1. There is already a Kentucky Winlink Net every week hosted by AF4Y, you can use HF or VHF RMS to send these.
   2. I will be starting a VHF only Winlink Net after the first of the year
   3. More details will be given soon.  If you are interested, start reading about AX.25 packet radio, Winlink, and watching lots of videos.
